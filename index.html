@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Welcome</h1>
+    </header>
+
+    <main>
+        <p>Your content goes here.</p>
+        <div>
+            <label for="message">Input :</label><br>
+        </div>
+        <div class="top-container">
+            <button id="aple-button">Extract</button>
+            <button id="remove-file">Remove File</button>
+            <input type="file" id="aple-fileinput" accept=".html,.htm">
+            <textarea 
+                id="aple-html" name="aple-html" rows="6" cols="50"
+                placeholder="Enter your text here...">
+            </textarea>
+
+            <button id="aple-download-btn">
+                Download Extracted Urls
+            </button>
+        </div>
+
+        <p id="status-line">
+
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DNC DO NOT CAT</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
