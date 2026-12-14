@@ -20,10 +20,10 @@ remove_file_btn.addEventListener("click", () => {
 aple_btn.addEventListener("click", async (event) => {
     console.log("sigmah");
     
-    const extracted_html_txt = aple_text_input.value;
+    const extracted_html_txt = aple_text_input.value.trim();
     
     const file = aple_file_input.files[0];
-    
+//    console.log(extracted_html_txt);
     if (!file && !extracted_html_txt) {
         status.textContent = "Please select an HTML file or paste HTML into the textbox";
         return;
@@ -46,6 +46,7 @@ aple_btn.addEventListener("click", async (event) => {
         current_playlist = extractAmazonPlaylistUrls(extracted_html);
         console.log(current_playlist);
         console.log(`Successfully extracted: ${current_playlist.length} song urls`);
+        status.textContent = `Successfully extracted ${current_playlist.length} song urls`;
     } catch (error) {
         status.textContent = `Error: ${error.message}`;
     }
